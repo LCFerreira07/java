@@ -1,9 +1,10 @@
 package Repository.Basic;
 
 public class basic {
+
+    // MY FIRST JAVA PROGRAM
     public static void main(String[] args) {
-        System.out.print("Hello World");
-        System.out.println("Como esta o dia?");
+        System.out.println("Hello World");
     }
     
 }
